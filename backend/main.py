@@ -1,20 +1,33 @@
 
 import sqlite3
+import os
+from pathlib import Path
 from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(title="FileSure CIN & LLPIN Checker API")
 
-# Allow React frontend to communicate with backend
+# Database path
+BASE_DIR = Path(__file__).resolve().parent
+DB_FILE = Path(os.getenv("DATABASE_PATH", BASE_DIR / "data" / "filesure.db"))
+
+# Allow frontend communication
+allowed_origins = [
+    "http://localhost:5173",
+]
+
+# Add deployed frontend URL through environment variable
+frontend_url = os.getenv("FRONTEND_URL")
+if frontend_url:
+    allowed_origins.append(frontend_url)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
-DB_FILE = "data/filesure.db"
 
 
 @app.get("/")
