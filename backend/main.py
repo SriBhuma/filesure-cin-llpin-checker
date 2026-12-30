@@ -1,25 +1,52 @@
 
 import sqlite3
 import os
+import gzip
+import shutil
 from pathlib import Path
+
 from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(title="FileSure CIN & LLPIN Checker API")
 
-# Database path
+# Database paths
 BASE_DIR = Path(__file__).resolve().parent
-DB_FILE = Path(os.getenv("DATABASE_PATH", BASE_DIR / "data" / "filesure.db"))
 
-# Allow frontend communication
+DB_FILE = Path(
+    os.getenv("DATABASE_PATH", str(BASE_DIR / "data" / "filesure.db"))
+)
+
+COMPRESSED_DB_FILE = BASE_DIR / "data" / "filesure.db.gz"
+
+
+# Extract database automatically when backend starts
+@app.on_event("startup")
+def prepare_database():
+    if not DB_FILE.exists():
+        if not COMPRESSED_DB_FILE.exists():
+            raise FileNotFoundError("Database file not found!")
+
+        DB_FILE.parent.mkdir(parents=True, exist_ok=True)
+
+        print("Extracting FileSure database...")
+
+        with gzip.open(COMPRESSED_DB_FILE, "rb") as source:
+            with open(DB_FILE, "wb") as destination:
+                shutil.copyfileobj(source, destination)
+
+        print("Database extracted successfully!")
+
+
+# CORS configuration
 allowed_origins = [
     "http://localhost:5173",
 ]
 
-# Add deployed frontend URL through environment variable
 frontend_url = os.getenv("FRONTEND_URL")
+
 if frontend_url:
-    allowed_origins.append(frontend_url)
+    allowed_origins.append(frontend_url.rstrip("/"))
 
 app.add_middleware(
     CORSMiddleware,
