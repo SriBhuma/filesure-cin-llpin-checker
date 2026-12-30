@@ -1,7 +1,8 @@
-
 import { useState } from 'react'
 import { validateIdentifier } from './utils/identifierValidator'
 import './App.css'
+
+const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 
 function App() {
   const [identifierType, setIdentifierType] = useState('CIN')
@@ -32,8 +33,8 @@ function App() {
 
     try {
       const endpoint = identifierType === 'CIN'
-        ? `http://127.0.0.1:8000/api/search?cin=${encodeURIComponent(identifier.trim())}`
-        : `http://127.0.0.1:8000/api/search-llp?llpin=${encodeURIComponent(identifier.trim())}`
+        ? `${API_URL}/api/search?cin=${encodeURIComponent(identifier.trim())}`
+        : `${API_URL}/api/search-llp?llpin=${encodeURIComponent(identifier.trim())}`
 
       const response = await fetch(endpoint)
 
