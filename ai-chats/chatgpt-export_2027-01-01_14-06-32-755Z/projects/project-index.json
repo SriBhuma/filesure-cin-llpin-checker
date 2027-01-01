@@ -1,0 +1,26 @@
+[
+  {
+    "id": "g-p-6b33dc286fac81918f0e0323ef5fe35f",
+    "name": "CIN Checker",
+    "workspace_id": "b8281387-f440-4714-a91a-1c477127eb43",
+    "conversation_count": 11
+  },
+  {
+    "id": "g-p-6aa156886f0c81919fa474a3455dc6b4",
+    "name": "billing",
+    "workspace_id": "b8281387-f440-4714-a91a-1c477127eb43",
+    "conversation_count": 3
+  },
+  {
+    "id": "g-p-6a98d016a5148191a7c14a99b4dfb664",
+    "name": "..",
+    "workspace_id": "b8281387-f440-4714-a91a-1c477127eb43",
+    "conversation_count": 0
+  },
+  {
+    "id": "g-p-69998522612c81918fbe27373cb60982",
+    "name": "1st app",
+    "workspace_id": "b8281387-f440-4714-a91a-1c477127eb43",
+    "conversation_count": 0
+  }
+]

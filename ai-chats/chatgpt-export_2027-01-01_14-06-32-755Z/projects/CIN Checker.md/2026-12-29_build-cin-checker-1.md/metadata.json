@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "conversation_id": "6b33dbc2-ccf0-83ec-ae16-52a873c5cb87",
+  "title": "Build CIN Checker\n",
+  "created_at": 1798560707.785936,
+  "updated_at": 1798560709.722489,
+  "exported_at": "2027-01-01T14:06:09.555Z",
+  "message_count": 32,
+  "branch": "current",
+  "branch_count": 1,
+  "project_id": "g-p-6b33dc286fac81918f0e0323ef5fe35f",
+  "project_title": "CIN Checker",
+  "archived": false,
+  "shared": true,
+  "share_id": "6b33dbc2-ccf0-83ec-ae16-52a873c5cb87",
+  "workspace_id": "b8281387-f440-4714-a91a-1c477127eb43",
+  "export_formats": {
+    "markdown": true,
+    "html": false,
+    "embedded_markdown": false,
+    "raw_json": false,
+    "thinking_summaries": false
+  },
+  "capability_snapshot": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:10.947Z"
+    },
+    "workspace_discovery": {
+      "status": "available",
+      "detail": "2 workspace/account ID(s) detected",
+      "checked_at": "2027-01-01T14:05:10.950Z"
+    },
+    "conversation_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:55.751Z"
+    },
+    "archived_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:32.037Z"
+    },
+    "projects_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:33.023Z"
+    },
+    "project_conversations": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:35.729Z"
+    },
+    "shared_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:37.073Z"
+    },
+    "workspace_alias": {
+      "status": "detected",
+      "detail": "Account 2 is an alias of an already scanned workspace; skipped.",
+      "checked_at": "2027-01-01T14:05:55.765Z"
+    }
+  }
+}

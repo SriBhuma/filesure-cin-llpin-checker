@@ -1,0 +1,220 @@
+{
+  "schema_version": 4,
+  "exported_at": "2027-01-01T14:06:32.746Z",
+  "embedded_markdown": false,
+  "conversation_count": 10,
+  "failures": 0,
+  "image_failures": 1,
+  "file_failures": 0,
+  "workspace_ids": [
+    "b8281387-f440-4714-a91a-1c477127eb43"
+  ],
+  "part": 1,
+  "incremental_since": null,
+  "capabilities": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:10.947Z"
+    },
+    "workspace_discovery": {
+      "status": "available",
+      "detail": "2 workspace/account ID(s) detected",
+      "checked_at": "2027-01-01T14:05:10.950Z"
+    },
+    "conversation_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:55.751Z"
+    },
+    "archived_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:32.037Z"
+    },
+    "projects_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:33.023Z"
+    },
+    "project_conversations": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:35.729Z"
+    },
+    "shared_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:05:37.073Z"
+    },
+    "workspace_alias": {
+      "status": "detected",
+      "detail": "Account 2 is an alias of an already scanned workspace; skipped.",
+      "checked_at": "2027-01-01T14:05:55.765Z"
+    },
+    "file_asset_download": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T14:06:30.651Z"
+    }
+  },
+  "files": [
+    {
+      "path": "projects/CIN Checker/2026-12-29_build-cin-checker-1/2026-12-29_build-cin-checker-1.md",
+      "size": 41226,
+      "mime_type": null,
+      "sha256": "c62cde1271911ab83489523eebe135f2087cd22aea332ef0d9d51c1d96e9fa75"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-29_build-cin-checker-1/metadata.json",
+      "size": 1850,
+      "mime_type": null,
+      "sha256": "73b4c3552eb4eb3442ef3412de9d27f15537a4b06a180eb3b92fc4eb8d2adfce"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-9/2026-12-30_continue-coding-9.md",
+      "size": 65034,
+      "mime_type": null,
+      "sha256": "f697480d2d3f5527be9847690ae52bf32302782751637baaeac30b74e1f353e5"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-9/metadata.json",
+      "size": 1852,
+      "mime_type": null,
+      "sha256": "c31148d6a8fed9b6b2ea38f241b7d197d4caf4dba9a1fc666bf1555f56e18d95"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-8/2026-12-30_continue-coding-8.md",
+      "size": 61799,
+      "mime_type": null,
+      "sha256": "dcde2d1860635757ce494267d91920808650ac74456e0b4c4e16c17d28a0f871"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-8/metadata.json",
+      "size": 1852,
+      "mime_type": null,
+      "sha256": "08dc9ab72d226e5cdac74153e511f6ba51494df94d062d9fb1c824c902c6e767"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-7/2026-12-30_continue-coding-7.md",
+      "size": 72784,
+      "mime_type": null,
+      "sha256": "4ed2c82c77de374620fa9a1ed49e2db4d5dbb888a849b049a8714bb3e559fd38"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-7/metadata.json",
+      "size": 1851,
+      "mime_type": null,
+      "sha256": "bfa8ff8a52da9ccc088e67d4bbd1c62d53197ff1a0ee40661406d371619c0ddd"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-6/2026-12-30_continue-coding-6.md",
+      "size": 75839,
+      "mime_type": null,
+      "sha256": "bd1fa06bbd75c3ad9547b80c35d04e17079c2e06104f689dff27f8892783aa06"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-6/metadata.json",
+      "size": 1852,
+      "mime_type": null,
+      "sha256": "397b6e55cbe46c1c92bb349562b78310bdc7bd05bfa16112964bcadf97b18430"
+    },
+    {
+      "path": "projects/Project/2026-12-30_continue-coding-5/2026-12-30_continue-coding-5.md",
+      "size": 80480,
+      "mime_type": null,
+      "sha256": "525fa3b00ff9828678c4c4492ae2c01e34a718665fb77e83be95c185ca2d8249"
+    },
+    {
+      "path": "projects/Project/2026-12-30_continue-coding-5/metadata.json",
+      "size": 1848,
+      "mime_type": null,
+      "sha256": "b5fe79d203ba41215503d391b6b33b10070c7ca5d8fbdc4a48d4104c36ffb1bb"
+    },
+    {
+      "path": "projects/Project/2026-12-30_continue-coding-2/2026-12-30_continue-coding-2.md",
+      "size": 61627,
+      "mime_type": null,
+      "sha256": "b701d5b938c80651f06b907a5a8c31d8fe05068cb20a3ca0dd3e9fdf12e1b3e7"
+    },
+    {
+      "path": "projects/Project/2026-12-30_continue-coding-2/metadata.json",
+      "size": 1848,
+      "mime_type": null,
+      "sha256": "ff2c96670a928f398a8a7d5246d581173a1e6d8046b8f96d7ce7e10352a53296"
+    },
+    {
+      "path": "projects/Project/2026-12-30_continue-coding-1/2026-12-30_continue-coding-1.md",
+      "size": 43464,
+      "mime_type": null,
+      "sha256": "296a86e9706fd327a0ac6757cfd190600f58b177c3fec60df22ccf616e43be1e"
+    },
+    {
+      "path": "projects/Project/2026-12-30_continue-coding-1/metadata.json",
+      "size": 1848,
+      "mime_type": null,
+      "sha256": "f29e4eb890da203c56a6adc5320546b9e46d755c6e5282967288fcf6a313414b"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-29_continue-coding/2026-12-29_continue-coding.md",
+      "size": 39432,
+      "mime_type": null,
+      "sha256": "99504c835c17a902f15bd9bfd3e16dbe657cedaea00071f8f64f523fe6c8f70c"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-29_continue-coding/images/img-002.png",
+      "size": 122136,
+      "mime_type": "image/png",
+      "sha256": "2a1affc2e69632937f83374b390cfc14a210775955100662228dc843b5c2f401",
+      "download": {
+        "source": "asset",
+        "http_status": 200,
+        "content_type": "image/png",
+        "content_length": null,
+        "received_bytes": 122136,
+        "attempts": 1
+      },
+      "integrity": {
+        "signature_valid": true,
+        "size_match": null,
+        "expected_bytes": null
+      }
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-29_continue-coding/metadata.json",
+      "size": 1979,
+      "mime_type": null,
+      "sha256": "f126c3a16f8e95aed6f902622395af5e665b501fa2cee23dc386f1297049e11b"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-4/2026-12-30_continue-coding-4.md",
+      "size": 36474,
+      "mime_type": null,
+      "sha256": "48584cfa91c8a48198503c3c563e608707c12a2eb04bd1b833de9a21a89e65aa"
+    },
+    {
+      "path": "projects/CIN Checker/2026-12-30_continue-coding-4/metadata.json",
+      "size": 1984,
+      "mime_type": null,
+      "sha256": "e3883573057e3876cf6e9ef8053ab2a41e14773a42d64bf0e4c1c95d03a88caf"
+    },
+    {
+      "path": "projects/project-index.json",
+      "size": 682,
+      "mime_type": null,
+      "sha256": "47ffefa2e27d07af9a503dc4526be505b6b1b4f86b365c023ff13119c9081278"
+    },
+    {
+      "path": "_diagnostic.log",
+      "size": 54902,
+      "mime_type": null,
+      "sha256": "552836a49abbd7b57faf32206508d6123f012bcbc1628fe9e5997c35719e5906"
+    },
+    {
+      "path": "_capabilities.json",
+      "size": 1165,
+      "mime_type": null,
+      "sha256": "051bdb2f52512840e1734d31214e04cf90b54fd29f0cc83d2585fc1473700e6d"
+    }
+  ]
+}
